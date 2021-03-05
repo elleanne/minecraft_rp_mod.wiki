@@ -2,7 +2,7 @@ Having a paid copy of Minecraft isn't necessarily a prerequisite to Minecraft se
 
 These instructions use Fabric's mod development toolchain because I am familiar with it and their sample mod is much more accessible than Forge's. Using Forge instead works in exactly the same way, besides getting a working mod project. It doesn't matter which you use because we're not touching Fabric/Forge for this project (yet), this is just a method to get a Minecraft client running for testing.
 
-If you use this method of playing Minecraft, you'll need to [enable Offline Mode](Offline-Server-Mode) on your server before your client can connect to it.
+If you use this method of playing Minecraft, you'll need to [enable offline mode](Offline-Server-Mode) on your server before your client can connect to it.
 
 ## Instructions
 
