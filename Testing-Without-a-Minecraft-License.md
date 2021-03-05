@@ -38,7 +38,7 @@ runClient {
 }
 ```
 
-If you're running multiple clients connected to the same server, you'll need a different username for each client. You can set a specific username every time you launch a new test client by adding it as a command-line argument:
+If you're running multiple clients connected to the same server, you'll need a different username for each client. You can set a specific username when you launch a new test client by adding it as a command-line argument:
 ```bash
 ./gradlew runClient --args="--username yournamehere"
 ```
