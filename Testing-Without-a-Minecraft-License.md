@@ -22,7 +22,7 @@ On Windows:
 
 On macOS/Linux:
 ```shell
-.\gradlew runClient
+./gradlew runClient
 ```
 
 The first run will take a while as Gradle (a build automation tool) downloads and patches Minecraft. Subsequent launches will be faster.
@@ -40,5 +40,5 @@ runClient {
 
 If you're running multiple clients connected to the same server, you'll need a different username for each client. You can set a specific username every time you launch a new test client by adding it as a command-line argument:
 ```bash
-.\gradlew.bat runClient --args="--username yournamehere"
+./gradlew runClient --args="--username yournamehere"
 ```
