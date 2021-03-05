@@ -27,7 +27,7 @@ On macOS/Linux:
 
 The first run will take a while as Gradle (a build automation tool) downloads and patches Minecraft. Subsequent launches will be faster.
 
-And that's it! Every time you want to launch a Minecraft client, just run `gradlew` from the mod directory. You can even open a new terminal window and run the Gradle task again to get multiple test clients:
+And that's it! Every time you want to launch a Minecraft client, just run the same Gradle task from the mod directory. You can even open a new terminal window and run the task again to get multiple test clients:
 ![Three Minecraft clients connected to the same server, all running on the same computer](https://cdn.discordapp.com/attachments/816017203999539291/817182526854266890/unknown.png)
 
 ## Customize username
