@@ -42,3 +42,4 @@ If you're running multiple clients connected to the same server, you'll need a d
 ```bash
 ./gradlew runClient --args="--username yournamehere"
 ```
+**Note:** You have to add the argument in that weird nested way shown above. This is because the `--args` argument supplies arguments for the Minecraft client, which are handed to it by the Gradle task.
