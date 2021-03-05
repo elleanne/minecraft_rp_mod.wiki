@@ -1,4 +1,4 @@
-Having a paid copy of Minecraft isn't necessarily a prerequisite to Minecraft server plugin development. Servers are always free, and some mod toolchains (such as Fabric and Forge) have a debug copy of Minecraft that works without a paid license.
+Having a paid copy of Minecraft isn't necessarily a prerequisite to Minecraft server plugin development. The Minecraft server software is always free, and some mod toolchains (such as Fabric and Forge) have a debug copy of Minecraft that works without a paid license.
 
 These instructions use Fabric's mod development toolchain because I am familiar with it and their sample mod is much more accessible than Forge's. Using Forge instead works in exactly the same way, besides getting a working mod project. It doesn't matter which you use because we're not touching Fabric/Forge for this project (yet), this is simply just a method to get a Minecraft client running for testing.
 
