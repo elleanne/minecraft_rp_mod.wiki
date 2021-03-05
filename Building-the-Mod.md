@@ -19,4 +19,4 @@ Every time you want to build the plugin:
 
 The first run will take a while as Gradle downloads and sets itself up. Subsequent runs will be much faster.
 
-The output plugin JAR is in `build/libs`.
+The output plugin JAR is in `build/libs`. Copy this into the `plugins` folder of your Bukkit server to install/update the plugin.
