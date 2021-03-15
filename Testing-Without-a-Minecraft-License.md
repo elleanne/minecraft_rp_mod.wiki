@@ -10,10 +10,8 @@ This is going to be separate from the plugin code, so make sure your terminal is
 First, grab a copy of the Fabric example mod:
 ```bash
 git clone https://github.com/FabricMC/fabric-example-mod.git
-```
-Or if you prefer using SSH:
-```bash
-git clone git@github.com:FabricMC/fabric-example-mod.git
+# Or if you're using SSH
+# git clone git@github.com:FabricMC/fabric-example-mod.git
 ```
 
 You might want to rename the `fabric-example-mod` directory to something like `minecraft-client` to avoid confusion about what you're using it for.
