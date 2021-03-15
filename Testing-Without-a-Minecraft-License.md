@@ -5,13 +5,18 @@ These instructions use Fabric's mod development toolchain because I am familiar 
 If you use this method of playing Minecraft, you'll need to [enable offline mode](Offline-Server-Mode) on your server before your client can connect.
 
 ## Instructions
+This is going to be separate from the plugin code, so make sure your terminal is not in a Git repository. I'd recommend starting out in the parent folder of the local plugin repository.
 
 First, grab a copy of the Fabric example mod:
+```bash
+git clone https://github.com/FabricMC/fabric-example-mod.git
+```
+Or if you prefer using SSH:
 ```bash
 git clone git@github.com:FabricMC/fabric-example-mod.git
 ```
 
-You might want to rename the `fabric-example-mod` directory to something like `minecraft-client` to avoid confusion about what you're using it for. Make sure this directory isn't inside a Git repository.
+You might want to rename the `fabric-example-mod` directory to something like `minecraft-client` to avoid confusion about what you're using it for.
 
 Open a terminal window and enter the `fabric-example-mod` directory (or whatever you renamed it to).
 
