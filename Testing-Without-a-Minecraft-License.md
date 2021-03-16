@@ -34,7 +34,7 @@ And that's it! Every time you want to launch a Minecraft client, just run the sa
 ![Three Minecraft clients connected to the same server, all running on the same computer](https://cdn.discordapp.com/attachments/816017203999539291/817182526854266890/unknown.png)
 
 ## Customize username
-By default, the test client uses a random username. That doesn't help much when you're testing a mod that stores data specific to individual players. You can set a default username by adding this to the `build.gradle` file inside the mod directory:
+By default, the test client uses a random username. That doesn't help much when you're testing a mod that stores data specific to individual players. You can set a default username by adding this to the `build.gradle` file inside the test client directory:
 ```groovy
 runClient {
     args '--username', 'yournamehere'
