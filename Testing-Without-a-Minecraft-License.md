@@ -16,7 +16,10 @@ git clone https://github.com/FabricMC/fabric-example-mod.git
 
 You might want to rename the `fabric-example-mod` directory to something like `minecraft-client` to avoid confusion about what you're using it for.
 
-Open a terminal window and enter the `fabric-example-mod` directory (or whatever you renamed it to).
+Open a terminal window and enter the `fabric-example-mod` directory (or whatever you renamed it to):
+```bash
+cd fabric-example-mod # or whatever you renamed it to
+```
 
 On Windows:
 ```shell
